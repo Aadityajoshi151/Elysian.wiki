@@ -27,7 +27,7 @@ services:
 ### Browser Side
 > [!NOTE]
 > Currently, Elysian is only avaible for Chrome/Brave. Firefox extension is coming soon. Once both extensions are created, they will be eventually made available on their respective browser's marketplace.
-1. Download and extract the extension's zip file from the [releases]() section of Elysian extension repository.
+1. Download and extract the extension's zip file from the [releases](https://github.com/Aadityajoshi151/Elysian-Extension/releases) section of Elysian extension repository.
 
 2. Open the Chrome/Brave browser and go to the installed extensions page.
 3. Turn on the developer mode.
