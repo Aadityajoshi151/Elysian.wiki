@@ -39,4 +39,4 @@ services:
 > Elysian notifies you about CRUD/Import/Export operations via browser notifications. It is recomended to allow the browser to show notifications at this point.
 6. Upon saving the credentials, you will be asked to export the browser's bookmarks to Elysian server. Once exported, any operation (Create, Re-order, Update, Delete) that you do on the browser's bookmarks, will be updated on Elysian server.
 
-At this point, you can head over to `http://<your-erver-ip>:6161` to see the bookmarks present on Elysian
+At this point, you can head over to `http://<your-server-ip>:6161` to see the bookmarks present on Elysian
